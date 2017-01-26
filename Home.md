@@ -23,5 +23,5 @@ Entità
 attributi
 message (contengono l'header)
 struct
-enum (permettono l'assegnazione del valore)
+enum (permettono l'assegnazione del valore) -> Sarebbe magari da autogenerare (magari sotto ifdef) mappa id_stringa;
 
